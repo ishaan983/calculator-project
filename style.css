@@ -46,11 +46,11 @@ button:hover {
 
 .clear {
   grid-column: span 4;
-  background: #ff4d4d;
+  background: blue;
   color: white;
 }
 
 .clear:hover {
-  background: #e63939;
+  background: #00008B;
 }
 
